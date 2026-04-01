@@ -1,16 +1,13 @@
-## Hi there 👋
+### 👋 Welcome to my profile!
 
-<!--
-**tiemeie/tiemeie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Puspa Latupono**.
 
-Here are some ideas to get you started:
+Passionate about clean code and open source. Based out of Jakarta, Indonesia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**My Stack:** `Next.js` · `Linux` · `Node.js` · `Vue.js`
+
+**Let's connect:**
+- [YouTube](https://youtube.com/@puspacodes)
+- [LinkedIn](https://linkedin.com/in/puspa-latupono-53)
+- [Facebook](https://facebook.com/puspa.latupono)
+- [Personal Site](https://puspa.latupono.id)
